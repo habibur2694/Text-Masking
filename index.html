@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Text Masking Example</title>
+<style>
+  body {
+    background: #777777; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+  }
+  .text {
+    font-size: 80px;
+    padding: 30px 60px;       
+    border: 2px solid white;  
+    border-radius: 5px;    
+    background-image: url('img/bg.jpg'); 
+    background-size: cover;
+    background-position: center;
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent; 
+  }
+</style>
+</head>
+<body>
+  <h1 class="text">HABULAB</h1>
+</body>
+</html>
